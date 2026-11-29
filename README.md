@@ -44,6 +44,9 @@ python scripts/build_ipk.py
 
 ## Install
 
+Compatibility checked against GL.iNet firmware 4.10.4 build 1109 (release1)
+and OpenWrt 23.05.4 r24012-d8dd03c46f.
+
 Requires the stock screen UI package (opkg will check this):
 
 | Package | Version |
